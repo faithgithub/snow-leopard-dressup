@@ -1,5 +1,5 @@
 node_modules/
 dist/
 deepseek.json
-data/
+/data/
 .DS_Store
